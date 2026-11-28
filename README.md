@@ -188,6 +188,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [Filewhisk](https://filewhisk.com/pdf-tools/) - Free browser-based PDF tools: merge with per-file page ranges and bookmarks, split by page, range or bookmark (or cut scanned spreads in half), delete pages with blank page detection, JPG to PDF and PDF to JPG. Client-side via pdf-lib and PDF.js; no uploads or signup.
 
 ### Converters
+- [ JPEG to PDF ]( https://jpegtopdf.org/ ) - Free browser converter that turns JPEG photos into one ordered PDF locally, with no upload, account or watermark.
 
 - [Refentra Images to PDF](https://refentra.com/tools/images-to-pdf/) - Combine JPEG, PNG, and WebP images into one PDF in the browser. Reorder pages and choose A4, Letter, or image-sized pages; no upload or account required.
 - [pdfcrowd](https://pdfcrowd.com/) - Automatically convert web pages to PDF. Also includes an API.
