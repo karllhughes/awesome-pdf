@@ -68,7 +68,7 @@ If you have a question or aren’t sure if something is worth including, you can
 
 ### PHP
 - [TCPDF](https://tcpdf.org/) - Generate PDFs in PHP.
-- [mPDF](https://mpdf.github.iohttps://tcpdf.org/) - Generate PDFs from UTF-8 encoded HTML.
+- [mPDF](https://mpdf.github.io/) - Generate PDFs from UTF-8 encoded HTML.
 - [FPDF](http://www.fpdf.org/) - Create PDFs in pure PHP.
 - [dompdf](https://dompdf.github.io/) - HTML to PDF converter.
 - [Snappy](https://github.com/KnpLabs/snappy) - Generate PDFs, thumbnails, and snapshots from websites.
