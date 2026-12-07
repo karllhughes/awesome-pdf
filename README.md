@@ -159,6 +159,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [Power PDF](https://www.kofax.com/products/power-pdf) - Desktop software promising accurate file conversion.
 - [PDFSpark](https://pdfspark.dev) - Free PDF generation API.
 - [Tanod PDF API](https://tanod.dev/learn/pdf-merge-api.html) - Pay-per-call PDF API and MCP tools: merge, split, compress, OCR, form fill, table extraction, PDF to Word, Office to PDF. No account; free daily tier, then per-call USDC payment over x402.
+- [HTF PDF Toolkit](https://howthtechnologyfactory.pro/products/pdf-toolkit.html?htf_product=pdf-toolkit&htf_campaign=PDF-TOOLKIT-001&htf_post=awesome-pdf-api-toolkit-01#agents) - Hosted API and MCP tool for PDF merge, split, compression and conversion, with single-file and batch jobs. Apify account required, with usage-based charges.
 
 ## Documentation
 
