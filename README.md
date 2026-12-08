@@ -52,6 +52,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [labelmake](https://labelmake.jp/javascript-pdf-generator-library/) - Simple PDF generator.
 - [Puppeteer](https://github.com/puppeteer/puppeteer) - Node library for controlling Chrome. Can also generate PDFs.
 - [React-pdf](https://react-pdf.org/) - React renderer for creating PDF files.
+- [RentnerPDF](https://github.com/RentnerKev/RentnerPDF) - TypeScript PDF generator with a Rust engine, Tailwind-style classes, and Factur-X support.
 - [dom-to-pdf](https://github.com/ovvn/dom-to-pdf) - Generate printable PDFs from DOM nodes.
 - [PDFObject](https://pdfobject.com/) - Embed PDFs in HTML.
 - [pdf2json](https://www.npmjs.com/package/pdf2json) - Node module to convert PDF to JSON.
