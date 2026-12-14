@@ -159,6 +159,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [Power PDF](https://www.kofax.com/products/power-pdf) - Desktop software promising accurate file conversion.
 - [PDFSpark](https://pdfspark.dev) - Free PDF generation API.
 - [Tanod PDF API](https://tanod.dev/learn/pdf-merge-api.html) - Pay-per-call PDF API and MCP tools: merge, split, compress, OCR, form fill, table extraction, PDF to Word, Office to PDF. No account; free daily tier, then per-call USDC payment over x402.
+- [Onyxcine PDF API](https://onyxcine.com/pdf) - Serverless JSON-template, Markdown, and HTML-to-PDF API (invoices, receipts, AI reports, 1200x630 OG cards) with a zero-dependency MIT MCP server and 50 monthly sandbox renders via Email OTP.
 
 ## Documentation
 
