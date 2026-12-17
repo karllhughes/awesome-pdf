@@ -84,6 +84,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [PDFQuery](https://github.com/jcushman/pdfquery) - Scrape PDF files using JQuery or XPath syntax.
 - [xpdf-python](https://pypi.org/project/xpdf-python/) - Python wrapper for XPDF.
 - [PDF Reports](https://edinburgh-genome-foundry.github.io/pdf_reports/index.html) - Generate reports from HTML or Pug templates.
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Open-source parser for PDFs and scans: Markdown, tables and schema fields, with the page and box for every value (runs on the vision model you choose).
 
 ### Go
 - [gopdf](https://github.com/signintech/gopdf) - Generate PDFs in Go.
