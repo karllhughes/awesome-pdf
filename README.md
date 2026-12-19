@@ -192,6 +192,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [Refentra Images to PDF](https://refentra.com/tools/images-to-pdf/) - Combine JPEG, PNG, and WebP images into one PDF in the browser. Reorder pages and choose A4, Letter, or image-sized pages; no upload or account required.
 - [pdfcrowd](https://pdfcrowd.com/) - Automatically convert web pages to PDF. Also includes an API.
 - [HTML to PDF](https://html2pdf.com/) - Free and automatic web to PDF converter.
+- [HosNet PDF to EPUB](https://hosnet.org/tools/pdf-to-epub/) - Free, account-free converter for text-based PDFs up to 50 MB; includes a downloadable PDF/EPUB pair showing how table data can be lost. Files are processed on the server.
 - [PDF Dark](https://pdfdark.org) – Free browser-based PDF dark-mode converter.
 - [pdfkits.app](https://pdfkits.app) - Online toolkit to merge, split, compress, convert and manipulate PDF files.
 - [Webpage to PDF](https://webpagetopdf.com/) - Paste in a URL and get a PDF file.
