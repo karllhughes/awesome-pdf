@@ -90,6 +90,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [pdfcpu](https://github.com/pdfcpu/pdfcpu) - Go library that can handle batch processing and encryption.
 - [UniDoc/UniPDF](https://www.unidoc.io/) - Commercial Go library.
 - [gofpdf](https://pkg.go.dev/github.com/jung-kurt/gofpdf) - High level support for text, drawing, and images.
+- [onepdf](https://recursiveai.org/onepdf/) - Pure Go library to read, repair, edit, fill, sign, redact and create PDFs, with text extraction in reading order and PDF/A and PDF/UA output. ([Source](https://github.com/recursive-ai-oss/onepdf-go))
 - [goreport](https://github.com/mikeshimura/goreport) - PDF report generator.
 
 ### C/C++
