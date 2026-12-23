@@ -57,6 +57,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [pdf2json](https://www.npmjs.com/package/pdf2json) - Node module to convert PDF to JSON.
 - [boxpdf](https://github.com/earonesty/boxpdf) - Memory optimized, streaming, flexbox JS PDF library.
 - [PDFBlack](https://pdf-black.com) - Privacy-first, client-side PDF tool suite (merge, split, Bates numbering, compression) running 100% in-browser via WebAssembly & Web Workers without server uploads. ([Source](https://github.com/nereoab/pdf-local-app))
+- [LocalPDF](https://localpdf.surge.sh/) - Browser-based PDF toolkit to merge, split, extract, delete pages, rotate and convert images to PDF; runs entirely client-side without uploading files. ([Source](https://github.com/livdiyoug/localpdf))
 
 
 ### Ruby
