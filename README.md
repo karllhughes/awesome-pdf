@@ -178,6 +178,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [Rails PDF](https://github.com/igorkasyanchuk/rails_pdf) - Create PDF documents from HTML in Ruby on Rails.
 
 ## Tools
+- [SafePDF](https://safepdf.de) - Open-source (GPL-3.0) offline desktop PDF toolkit for Windows, macOS, and Linux to compress, merge, split, convert (Word, JPG, TXT), sanitize metadata, and export PDF/A-2b locally. ([Source](https://github.com/mcagriaksoy/SafePDF))
 - [OffPDF](https://offpdf.com) - Open-source desktop PDF toolbox for editing, merging, conversion, compression, OCR, and more, with all processing performed locally.
 - [PDF Toolbox](https://pdftoolbox-three.vercel.app) - Free browser-based PDF tools. Compress, merge, split, convert. All local WebAssembly processing — no file uploads.
 - [hushvert](https://hushvert.com) - Privacy-first browser-based PDF tools. Merge, split, rotate, and render PDFs locally via WebAssembly with no file uploads, plus a hosted API for PDF to Word and Office to PDF.
