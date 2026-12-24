@@ -244,6 +244,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [In-Tab Tools](https://intabtools.com/pdf/pdf-to-md) - Browser-based PDF tools: convert PDF to Markdown, convert Markdown to PDF, and remove PDF metadata (author, producer, etc). All processing runs client-side in the browser tab; no file is uploaded and no account is required. PDF-to-Markdown reads the PDF's existing text layer, so a scanned PDF with no text layer cannot be converted (no OCR).
 - [JustFill](https://justfill.app/solutions/fill-pdf-from-excel) - Hosted PDF form filler with reusable field layouts and Excel/CSV batch filling. Account required; free allowance and paid plans.
 - [PixelTools](https://pixeltools.io/) - Free browser-based PDF toolkit — merge, split, compress, convert, rotate, and watermark. 100% client-side via WebAssembly, no signup.
+- [RedactBox (敏隐)](https://redactbox.apps.grok.bot/) - Browser-based PDF redaction tool that detects phone numbers, SSNs, resident IDs, bank card and account numbers, email addresses and credit codes, allows manual boxes, and exports pages rendered to images with the boxes and an optional watermark burned into the pixels. Metadata can be stripped and the exported file is checked again for remaining text. Runs in the browser; free tier up to 3 pages per file, Pro is a one-time license.
 
 ## Software
 
