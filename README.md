@@ -46,6 +46,7 @@ If you have a question or aren’t sure if something is worth including, you can
 - [pdfmake](http://pdfmake.org/#/) - Wrapper for PDFKit offering a few extra features.
 - [PDF-LIB](https://pdf-lib.js.org/) - Pure JavaScript PDF library.
 - [PDF Local Processor](https://github.com/privitools/pdf-local-processor) - Browser helpers for extracting native PDF text, rewriting PDFs, and converting images to PDF without uploading input bytes.
+- [avery-5160-qr-bin-labels](https://github.com/LiuZhiXiong/avery-5160-qr-bin-labels) - Millimeter-calibrated Node.js CLI & ESM library (MIT) built on pdf-lib for generating printable Avery 5160 (30-up) and 4x6 thermal QR storage bin label PDFs from CSV with X/Y print offset calibration.
 - [PDF.js](https://mozilla.github.io/pdf.js/) - Standards-based, general-purpose viewer.
 - [ng2-pdfjs-viewer](https://github.com/intbot/ng2-pdfjs-viewer) - Angular PDF viewer component built on PDF.js (annotations, forms, signatures, search, read-aloud).
 - [jsPDF](https://github.com/MrRio/jsPDF) - Advanced, well-documented library.
